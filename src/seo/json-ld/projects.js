@@ -35,7 +35,7 @@ const PROJECTS_SCHEMA = [
     url: 'https://github.com/Kyonax/org2html',
     applicationCategory: 'DeveloperApplication',
     programmingLanguage: [_lang('TypeScript'), _lang('JavaScript')],
-    softwareVersion: 'v0.1.0',
+    softwareVersion: PROJECTS.org2html.version,
   }),
   _project('kyo-blog', {
     name: PROJECTS['kyo-blog'].name,
@@ -43,7 +43,7 @@ const PROJECTS_SCHEMA = [
     sameAs: 'https://github.com/Kyonax/kyo-blog',
     applicationCategory: 'WebApplication',
     programmingLanguage: [_lang('TypeScript'), _lang('JavaScript')],
-    softwareVersion: 'v0.1.0',
+    softwareVersion: PROJECTS['kyo-blog'].version,
   }),
   _project('reckit', {
     name: PROJECTS['reckit'].name,
@@ -52,17 +52,16 @@ const PROJECTS_SCHEMA = [
     sameAs: 'https://github.com/kyonax/reckit',
     applicationCategory: 'MultimediaApplication',
     programmingLanguage: [_lang('JavaScript'), _lang('Vue.js')],
-    softwareVersion: 'v0.3.0',
+    softwareVersion: PROJECTS.reckit.version,
   }),
   _project('nano-core', {
     name: PROJECTS['nano-core'].name,
     alternateName: '@ccs-devhub/nano-core',
     description: 'Lightweight free-software modular core for Discord bots, with command injection, a live dashboard, and community-driven modules.',
-    url: 'https://nano-core.kyonax.tech',
     sameAs: 'https://github.com/ccs-devhub/nano-core',
     applicationCategory: 'DeveloperApplication',
     programmingLanguage: [_lang('TypeScript'), _lang('JavaScript')],
-    softwareVersion: 'v0.6.1',
+    softwareVersion: PROJECTS['nano-core'].version,
     license: 'https://spdx.org/licenses/MPL-2.0.html',
   }),
 ];

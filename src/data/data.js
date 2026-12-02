@@ -22,7 +22,7 @@ export const SEO = {
   keywords: [
     'Cristian D. Moreno', 'Kyonax', 'KYO-T', 'kyonax_on_tech', '京',
     'Frontend Engineer', 'Full Stack Developer', 'Full-Stack Engineer', 'Vue.js', 'TypeScript',
-    'Web Performance', 'AgileEngine', 'Madison Reed', 'Zerønet Labs',
+    'Web Performance', 'AgileEngine', 'Zerønet Labs',
     'Bogotá Developer', 'Colombia Frontend', 'Senior Software Engineer',
     'Remote Developer', 'LATAM Developer', 'Colombia Software Engineer', 'JavaScript Developer',
     'Web Developer', 'Full Stack Web Developer', 'Software Developer',
