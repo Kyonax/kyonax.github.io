@@ -19,11 +19,17 @@ export const RAW_HTML_KEYS = new Set([
   /* Resume page (/resume, /es/hoja-de-vida) */
   'kyo-web.resume.summary',
   'kyo-web.resume.role-line',
+  'kyo-web.resume.tech.brightrac',
   'kyo-web.resume.tech.agile-engine',
   'kyo-web.resume.tech.zeronet',
   'kyo-web.resume.tech.softtek',
   'kyo-web.resume.tech.cabeza-rota',
 
+  'kyo-web.content-data.experience.brightrac.description',
+  'kyo-web.content-data.experience.brightrac.specs',
+  'kyo-web.content-data.experience.brightrac.tools',
+  'kyo-web.content-data.experience.brightrac.activities',
+  'kyo-web.content-data.experience.brightrac.impact',
   'kyo-web.content-data.experience.agile-engine.description',
   'kyo-web.content-data.experience.agile-engine.specs',
   'kyo-web.content-data.experience.agile-engine.tools',
