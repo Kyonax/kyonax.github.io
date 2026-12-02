@@ -79,7 +79,10 @@ const ROW_IDS = [
 ];
 
 const stack_count = TECHNOLOGIES.length;
-const project_count = PROJECTS ? Object.keys(PROJECTS).length : 0;
+/* "N ACTIVE" counts only work still moving, never delivered or paused work. */
+const INACTIVE_STATUSES = new Set(['DONE', 'ON_HOLD', 'ON_TODO', 'DEPRECATED']);
+const _is_active = (p) => !INACTIVE_STATUSES.has(p.status);
+const project_count = Object.values(PROJECTS || {}).filter(_is_active).length;
 const review_count = TESTIMONIALS.length;
 
 /* Company count reads the experience timeline's own i18n entries, so a
