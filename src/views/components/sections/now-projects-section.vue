@@ -678,7 +678,11 @@ useProximityHover(
             </div>
             <span class="now-projects-section__countdown-tz">{{ t('kyo-web.landing.projects.timezone-label') }}</span>
           </div>
-          <div v-else class="now-projects-section__countdown">
+          <!-- No deadline and no end date: no date box, never an empty one. -->
+          <div
+            v-else-if="card.completed_segs.length"
+            class="now-projects-section__countdown"
+          >
             <div class="now-projects-section__countdown-head">
               <span class="now-projects-section__countdown-label">{{ t('kyo-web.landing.projects.ended-in-prefix') }}</span>
             </div>

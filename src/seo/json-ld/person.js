@@ -21,10 +21,10 @@ const WORK_LOCATIONS = [
 
 const EMPLOYERS = {
   current: [
-    { name: 'AgileEngine',  url: 'https://agileengine.com/' },
     { name: 'Zerønet Labs', url: 'https://github.com/zeronet-labs' },
   ],
   past: [
+    { name: 'AgileEngine', url: 'https://agileengine.com/' },
     { name: 'Softtek',     url: 'https://softtek.com' },
     { name: 'Cabeza Rota', url: 'https://cabezarota.co' },
   ],
@@ -34,7 +34,7 @@ const EMPLOYERS = {
 const EDUCATION = [
   {
     '@type': 'CollegeOrUniversity',
-    name: 'Universidad de Los Llanos',
+    name: 'Universidad de los Llanos',
     address: { '@type': 'PostalAddress', addressLocality: 'Villavicencio', addressRegion: 'Meta', addressCountry: 'CO' },
   },
   {
@@ -119,30 +119,37 @@ export const buildPersonJsonLd = (locale) => ({
   worksFor: [
     {
       '@type': 'EmployeeRole',
-      roleName: 'Senior Software Engineer (Frontend)',
+      roleName: 'Senior Full-Stack Engineer',
+      startDate: '2026-07',
+      endDate: '2026-10',
+      worksFor: _org(EMPLOYERS.past[0]),
+    },
+    {
+      '@type': 'EmployeeRole',
+      roleName: 'Senior Full-Stack Engineer',
       startDate: '2025-10',
       endDate: '2026-05',
-      worksFor: _org(EMPLOYERS.current[0]),
+      worksFor: _org(EMPLOYERS.past[0]),
     },
     {
       '@type': 'EmployeeRole',
       roleName: 'Independent Full-Stack Engineer',
       startDate: '2018-01',
-      worksFor: _org(EMPLOYERS.current[1]),
+      worksFor: _org(EMPLOYERS.current[0]),
     },
     {
       '@type': 'EmployeeRole',
       roleName: 'Senior Full-Stack Engineer',
       startDate: '2023-11',
       endDate: '2025-07',
-      worksFor: _org(EMPLOYERS.past[0]),
+      worksFor: _org(EMPLOYERS.past[1]),
     },
     {
       '@type': 'EmployeeRole',
       roleName: 'Senior Frontend & Growth Engineer',
       startDate: '2020-10',
       endDate: '2023-11',
-      worksFor: _org(EMPLOYERS.past[1]),
+      worksFor: _org(EMPLOYERS.past[2]),
     },
   ],
   /* alumniOf is EDUCATIONAL institutions (schema.org). It previously held former

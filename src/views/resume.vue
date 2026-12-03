@@ -60,7 +60,7 @@ const crumbs = computed(() => [
 ]);
 
 /* CV \cventry order. */
-const ENTRY_IDS = ['agile-engine', 'zeronet', 'softtek', 'cabeza-rota'];
+const ENTRY_IDS = ['brightrac', 'agile-engine', 'zeronet', 'softtek', 'cabeza-rota'];
 
 const entries = computed(() => ENTRY_IDS.map((id) => {
   const meta = tm(`kyo-web.resume.entries.${id}`);

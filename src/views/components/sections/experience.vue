@@ -37,11 +37,12 @@ const ExperienceBrain = defineAsyncComponent(() =>
 
 const { t, locale } = useI18n();
 
-/* Mirrors the four \cventry rows of the verified CVs (EN 3afb94d4 / ES e7d13e27).
+/* Mirrors the five \cventry rows of the verified CVs (EN 3afb94d4 / ES e7d13e27).
    The three former Cabeza-Rota cards were consolidated into one on 2026-08-15 to
    match the CV, which states a single 10/2020-11/2023 engagement. */
 const ENTRIES = [
   { id: 'zeronet',      tone: 'primary' },
+  { id: 'brightrac',    tone: 'neutral' },
   { id: 'agile-engine', tone: 'neutral' },
   { id: 'softtek',      tone: 'neutral' },
   { id: 'cabeza-rota',  tone: 'neutral' },
@@ -67,6 +68,16 @@ const TOKEN_DISPLAY = {
   'rspec': 'RSpec',
   'graphql': 'GraphQL',
   'a/b-testing': 'A/B Testing',
+  'zod': 'Zod',
+  'react-hook-form': 'React Hook Form',
+  'sheetjs': 'SheetJS',
+  'upstash-redis': 'Upstash Redis',
+  'axe': 'axe',
+  'shadcn/ui': 'shadcn/ui',
+  'tanstack-table': 'TanStack Table',
+  'better-auth': 'Better Auth',
+  'react-email': 'React Email',
+  'posthog': 'PostHog',
 };
 
 const _format_label = (raw) =>

@@ -50,6 +50,22 @@ export const TRANSLATIONS_RESUME = {
           },
         ],
         'entries': {
+          'brightrac': {
+            'period': '07/2026 – 10/2026',
+            'location': 'Remote - Villavicencio/Colombia',
+            'orgs': [
+              {
+                'name': 'AgileEngine',
+                'href': 'https://agileengine.com',
+                'tip': 'US software engineering partner',
+              },
+              {
+                'name': 'Brightrac',
+                'href': 'https://www.brightrac.com',
+                'tip': 'US public sector payment solutions firm',
+              },
+            ],
+          },
           'agile-engine': {
             'period': '10/2025 – 05/2026',
             'location': 'Remote - Villavicencio/Colombia',
@@ -109,17 +125,18 @@ export const TRANSLATIONS_RESUME = {
         'education-title': 'EDUCATION',
         'tech-label': 'Additional technologies',
         'signoff': 'Cristian D. Moreno - Resume',
-        'summary': 'Specializes in building performant and scalable e-commerce, SaaS, backend applications, and product page projects using <strong>React, Vue.js, and Node.js</strong>, with over <strong>8 years</strong> of full stack and visual design experience. Delivered frontend and backend architectures for Madison Reed’s storefront serving <strong>~500k monthly visits</strong> and Maritz’s self service platform, achieving <strong>20–60%</strong> conversion increases on <strong>more than 20 sites</strong> through performance, SEO/AEO optimization, and strong UI/UX design, with end to end project ownership and implementation of AI agent workflows and automation.',
+        'summary': 'Builds performant, scalable architectures for e-commerce, SaaS, product pages, implementing proper SEO and accessibility, with 8 years of <strong>full-stack</strong> and <strong>UI/UX design</strong> experience, including npm packages, <strong>design systems</strong>, experience integrating <strong>agentic workflows</strong>, automation, and AI-orchestration systems.',
         'tech': {
-          'agile-engine': 'JavaScript, HTML5, CSS3, Lazy Loading, A/B Testing, Segment, GPT, LiteLLM',
-          'zeronet': 'Bash, Nuxt.js, HTML5, CSS3, Material UI, Styled Components, Turbopack, Babel, Gulp, Grunt, Vercel, Linux, Lazy Loading, Segment, Sentry, GPT, LLM Orchestration, Figma',
-          'softtek': 'JavaScript, Bash, HTML5, CSS3, Code Splitting, Lazy Loading, Figma',
-          'cabeza-rota': 'Redux, Recoil, GraphQL, Apollo, WebSockets, Heatmaps, MongoDB',
+          'brightrac': 'Tailwind CSS, shadcn/ui, TanStack Table, Supabase, Better Auth, Resend, React Email, PostHog, Vercel, ESLint',
+          'agile-engine': 'JavaScript, HTML5, CSS3, Pug, Stylus, Vue Router, Segment, LiteLLM, A/B Testing, Google Analytics 4 (GA4)',
+          'zeronet': 'Nuxt.js, Material UI, Styled Components, Turbopack, Bash, Sentry, Segment',
+          'softtek': 'JavaScript, Bash, HTML5, CSS3, Code Splitting, Lazy Loading, Figma, PostCSS, Babel',
+          'cabeza-rota': 'Adobe Suite (Photoshop, Illustrator, Premiere Pro, After Effects), Redux, Recoil, Zustand, Context API, GraphQL, Apollo, WebSockets, MongoDB',
         },
         'education': [
           {
             'period': '2018 – 2020',
-            'school': 'Universidad de Los Llanos',
+            'school': 'Universidad de los Llanos',
             'place': 'Villavicencio/Colombia',
             'detail': '<strong>Systems Engineering - Relevant Completed Subjects:</strong> Fundamentals of Programming - Introduction to Systems Engineering - Logical Thinking - Data Structures - Science, Technology, and Development',
           },
@@ -176,6 +193,22 @@ export const TRANSLATIONS_RESUME = {
           },
         ],
         'entries': {
+          'brightrac': {
+            'period': '07/2026 – 10/2026',
+            'location': 'Remoto - Villavicencio/Colombia',
+            'orgs': [
+              {
+                'name': 'AgileEngine',
+                'href': 'https://agileengine.com',
+                'tip': 'Partner de ingeniería de software en EE. UU.',
+              },
+              {
+                'name': 'Brightrac',
+                'href': 'https://www.brightrac.com',
+                'tip': 'Firma de soluciones de pago para el sector público en EE. UU.',
+              },
+            ],
+          },
           'agile-engine': {
             'period': '10/2025 – 05/2026',
             'location': 'Remoto - Villavicencio/Colombia',
@@ -235,17 +268,18 @@ export const TRANSLATIONS_RESUME = {
         'education-title': 'EDUCACIÓN',
         'tech-label': 'Tecnologías adicionales',
         'signoff': 'Cristian D. Moreno - Hoja de Vida',
-        'summary': 'Especializado en construir plataformas e-commerce, SaaS, aplicaciones backend y páginas de producto escalables y de alto rendimiento con <strong>React, Vue.js y Node.js</strong>, con más de <strong>8 años</strong> de experiencia en desarrollo full stack y diseño visual. Entregué arquitecturas frontend y backend para la tienda e-commerce de Madison Reed, que atiende <strong>~500k visitas mensuales</strong>, y para la plataforma de autogestión de Maritz, logrando aumentos de conversión del <strong>20–60%</strong> en <strong>más de 20 sitios</strong> mediante optimización de rendimiento y SEO/AEO, un diseño UI/UX sólido y ownership de principio a fin del proyecto, con implementación de flujos de agentes de IA y automatización.',
+        'summary': 'Construyo arquitecturas escalables y de alto rendimiento para e-commerce, SaaS y páginas de producto, implementando un SEO y una accesibilidad adecuados, con 8 años de experiencia en <strong>full-stack</strong> y <strong>diseño UI/UX</strong> que incluye paquetes npm, <strong>design systems</strong> y la integración de <strong>flujos agénticos</strong>, automatización y sistemas de orquestación de IA.',
         'tech': {
-          'agile-engine': 'JavaScript, HTML5, CSS3, Lazy Loading, A/B Testing, Segment, GPT, LiteLLM',
-          'zeronet': 'Bash, Nuxt.js, HTML5, CSS3, Material UI, Styled Components, Turbopack, Babel, Gulp, Grunt, Vercel, Linux, Lazy Loading, Segment, Sentry, GPT, LLM Orchestration, Figma',
-          'softtek': 'JavaScript, Bash, HTML5, CSS3, Code Splitting, Lazy Loading, Figma',
-          'cabeza-rota': 'Redux, Recoil, GraphQL, Apollo, WebSockets, Heatmaps, MongoDB',
+          'brightrac': 'Tailwind CSS, shadcn/ui, TanStack Table, Supabase, Better Auth, Resend, React Email, PostHog, Vercel, ESLint',
+          'agile-engine': 'JavaScript, HTML5, CSS3, Pug, Stylus, Vue Router, Segment, LiteLLM, A/B Testing, Google Analytics 4 (GA4)',
+          'zeronet': 'Nuxt.js, Material UI, Styled Components, Turbopack, Bash, Sentry, Segment',
+          'softtek': 'JavaScript, Bash, HTML5, CSS3, Code Splitting, Lazy Loading, Figma, PostCSS, Babel',
+          'cabeza-rota': 'Adobe Suite (Photoshop, Illustrator, Premiere Pro, After Effects), Redux, Recoil, Zustand, Context API, GraphQL, Apollo, WebSockets, MongoDB',
         },
         'education': [
           {
             'period': '2018 – 2020',
-            'school': 'Universidad de Los Llanos',
+            'school': 'Universidad de los Llanos',
             'place': 'Villavicencio/Colombia',
             'detail': '<strong>Ingeniería de Sistemas - Asignaturas Relevantes Cursadas:</strong> Fundamentos de Programación - Introducción a la Ingeniería de Sistemas - Pensamiento Lógico - Estructuras de Datos - Ciencia, Tecnología y Desarrollo',
           },
